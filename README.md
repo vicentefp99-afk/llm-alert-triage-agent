@@ -93,3 +93,6 @@ tests/        12 tests, no network needed
 
 Vicente Fernández Pérez — CompTIA Security+ · IBM AI Engineering · AI Agents & Agentic Design
 Patterns (DeepLearning.AI) · Diploma de Experto en Ingeniería Inversa e Inteligencia Malware (UMA).
+
+Personal project, built on my own during 2026 alongside my training and published here in
+December 2026 together with the rest of my portfolio.
