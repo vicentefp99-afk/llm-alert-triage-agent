@@ -1,0 +1,5 @@
+{
+  "FIN-LT-042": {"hostname": "FIN-LT-042", "owner": "Finance – accounts payable", "criticality": "high", "role": "user laptop with access to the payment system"},
+  "IT-ADM-01": {"hostname": "IT-ADM-01", "owner": "IT operations", "criticality": "medium", "role": "administration workstation, runs signed maintenance scripts"},
+  "HR-LT-007": {"hostname": "HR-LT-007", "owner": "Human resources", "criticality": "medium", "role": "user laptop"}
+}

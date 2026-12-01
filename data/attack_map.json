@@ -1,0 +1,10 @@
+[
+  {"id": "T1059.001", "name": "Command and Scripting Interpreter: PowerShell", "keywords": ["powershell", "pwsh"]},
+  {"id": "T1027", "name": "Obfuscated Files or Information", "keywords": [" -enc", "encodedcommand", "frombase64string"]},
+  {"id": "T1105", "name": "Ingress Tool Transfer", "keywords": ["downloadstring", "downloadfile", "invoke-webrequest", "urlcache", "wget", "curl"]},
+  {"id": "T1566.001", "name": "Phishing: Spearphishing Attachment", "keywords": ["winword", "excel.exe", "outlook"]},
+  {"id": "T1204.002", "name": "User Execution: Malicious File", "keywords": ["winword", "excel.exe", ".docm", ".xlsm"]},
+  {"id": "T1003.001", "name": "OS Credential Dumping: LSASS Memory", "keywords": ["lsass", "minidump", "sekurlsa"]},
+  {"id": "T1053.005", "name": "Scheduled Task/Job: Scheduled Task", "keywords": ["schtasks"]},
+  {"id": "T1490", "name": "Inhibit System Recovery", "keywords": ["shadowcopy", "delete shadows", "vssadmin"]}
+]

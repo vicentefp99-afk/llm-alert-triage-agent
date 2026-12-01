@@ -1,0 +1,6 @@
+{
+  "198.51.100.23": {"indicator": "198.51.100.23", "known": true, "verdict": "malicious", "source": "internal blocklist", "tags": ["emotet", "malware-distribution"], "first_seen": "2026-11-12"},
+  "update-cdn.top": {"indicator": "update-cdn.top", "known": true, "verdict": "malicious", "source": "phishing campaign INC-2026-1182", "tags": ["c2"], "first_seen": "2026-11-28"},
+  "203.0.113.77": {"indicator": "203.0.113.77", "known": true, "verdict": "malicious", "source": "C2 tracker", "tags": ["cobalt-strike"], "first_seen": "2026-10-03"},
+  "repo.corp-tools.com": {"indicator": "repo.corp-tools.com", "known": true, "verdict": "benign", "source": "asset inventory", "tags": ["internal-software-repository"]}
+}

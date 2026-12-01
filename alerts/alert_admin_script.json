@@ -1,0 +1,11 @@
+{
+  "alert_id": "EDR-2026-55121",
+  "rule": "PowerShell Download Activity",
+  "hostname": "IT-ADM-01",
+  "user": "CORP\\it.ops",
+  "parent_process": "C:\\Windows\\System32\\svchost.exe (Task Scheduler)",
+  "process": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "command_line": "powershell.exe -File C:\\Maintenance\\update-agents.ps1  (Invoke-WebRequest https://repo.corp-tools.com/agent/latest.msi)",
+  "network": "outbound TCP 443 to repo.corp-tools.com",
+  "timestamp": "2026-11-30T02:00:05Z"
+}
